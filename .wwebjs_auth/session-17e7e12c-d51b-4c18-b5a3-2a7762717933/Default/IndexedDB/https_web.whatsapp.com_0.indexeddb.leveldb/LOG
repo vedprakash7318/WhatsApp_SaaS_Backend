@@ -1,0 +1,5 @@
+2026/05/27-12:34:42.893 14ac Creating DB C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-17e7e12c-d51b-4c18-b5a3-2a7762717933\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/05/27-12:34:42.903 14ac Reusing MANIFEST C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-17e7e12c-d51b-4c18-b5a3-2a7762717933\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/27-14:05:52.945 4e7c Level-0 table #5: started
+2026/05/27-14:05:52.996 4e7c Level-0 table #5: 1092514 bytes OK
+2026/05/27-14:05:53.000 4e7c Delete type=0 #3

@@ -1,0 +1,23 @@
+2026/04/22-22:45:56.779 30ec Creating DB C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-00ebb2cf-201c-417f-b603-e5556243df2c\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb since it was missing.
+2026/04/22-22:45:56.789 30ec Reusing MANIFEST C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-00ebb2cf-201c-417f-b603-e5556243df2c\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/22-22:46:28.428 254c Level-0 table #5: started
+2026/04/22-22:46:28.481 254c Level-0 table #5: 1031763 bytes OK
+2026/04/22-22:46:28.487 254c Delete type=0 #3
+2026/04/22-22:46:31.822 254c Level-0 table #7: started
+2026/04/22-22:46:31.866 254c Level-0 table #7: 1005032 bytes OK
+2026/04/22-22:46:31.869 254c Delete type=0 #4
+2026/04/22-22:46:31.924 43dc Compacting 1@1 + 1@2 files
+2026/04/22-22:46:32.076 43dc Generated table #8@1: 25088 keys, 975312 bytes
+2026/04/22-22:46:32.076 43dc Compacted 1@1 + 1@2 files => 975312 bytes
+2026/04/22-22:46:32.078 43dc compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/22-22:46:32.079 43dc Delete type=2 #5
+2026/04/22-22:46:32.079 43dc Delete type=2 #7
+2026/04/22-22:47:09.691 254c Level-0 table #10: started
+2026/04/22-22:47:09.744 254c Level-0 table #10: 1188783 bytes OK
+2026/04/22-22:47:09.750 254c Delete type=0 #6
+2026/04/22-22:47:10.430 254c Compacting 1@1 + 1@2 files
+2026/04/22-22:47:10.525 254c Generated table #11@1: 28436 keys, 1214024 bytes
+2026/04/22-22:47:10.526 254c Compacted 1@1 + 1@2 files => 1214024 bytes
+2026/04/22-22:47:10.528 254c compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/04/22-22:47:10.529 254c Delete type=2 #8
+2026/04/22-22:47:10.529 254c Delete type=2 #10

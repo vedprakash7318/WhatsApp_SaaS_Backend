@@ -1,0 +1,5 @@
+2026/05/27-12:41:54.926 5210 Creating DB C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-a16335b2-6984-46e6-8b3e-bff9409928c1\Default\Local Storage\leveldb since it was missing.
+2026/05/27-12:41:54.996 5210 Reusing MANIFEST C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-a16335b2-6984-46e6-8b3e-bff9409928c1\Default\Local Storage\leveldb/MANIFEST-000001
+2026/05/27-13:37:45.519 5210 Level-0 table #5: started
+2026/05/27-13:37:45.540 5210 Level-0 table #5: 20498 bytes OK
+2026/05/27-13:37:45.546 5210 Delete type=0 #3

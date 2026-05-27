@@ -1,0 +1,43 @@
+2026/05/27-12:02:08.629 4f7c Reusing MANIFEST C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-8f97926a-affc-476a-86e4-9e8cd48a57f1\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/27-12:02:08.636 4f7c Recovering log #6688
+2026/05/27-12:02:08.684 4f7c Reusing old log C:\Users\kripa\OneDrive\Documents\SaaS_WhatsApp\backend\.wwebjs_auth\session-8f97926a-affc-476a-86e4-9e8cd48a57f1\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/006688.log 
+2026/05/27-12:02:17.034 980 Level-0 table #6708: started
+2026/05/27-12:02:17.073 980 Level-0 table #6708: 1236023 bytes OK
+2026/05/27-12:02:17.076 980 Delete type=0 #6688
+2026/05/27-12:02:17.571 1bfc Compacting 1@1 + 0@2 files
+2026/05/27-12:02:17.622 1bfc Generated table #6709@1: 21033 keys, 526584 bytes
+2026/05/27-12:02:17.628 1bfc Generated table #6710@1: 292 keys, 16478 bytes
+2026/05/27-12:02:17.628 1bfc Compacted 1@1 + 0@2 files => 543062 bytes
+2026/05/27-12:02:17.629 1bfc compacted to: files[ 0 0 2 14 0 0 0 ]
+2026/05/27-12:02:17.633 4f7c Compacting 1@2 + 10@3 files
+2026/05/27-12:02:17.738 4f7c Generated table #6711@2: 47324 keys, 2230704 bytes
+2026/05/27-12:02:17.858 4f7c Generated table #6712@2: 54012 keys, 2213632 bytes
+2026/05/27-12:02:17.966 4f7c Generated table #6713@2: 61256 keys, 2231164 bytes
+2026/05/27-12:02:18.044 4f7c Generated table #6714@2: 39886 keys, 2203143 bytes
+2026/05/27-12:02:18.089 4f7c Generated table #6715@2: 9573 keys, 2153785 bytes
+2026/05/27-12:02:18.120 4f7c Generated table #6716@2: 1150 keys, 2136556 bytes
+2026/05/27-12:02:18.151 4f7c Generated table #6717@2: 1278 keys, 2136577 bytes
+2026/05/27-12:02:18.209 4f7c Generated table #6718@2: 13318 keys, 2195566 bytes
+2026/05/27-12:02:18.301 4f7c Generated table #6719@2: 26376 keys, 2226087 bytes
+2026/05/27-12:02:18.356 4f7c Generated table #6720@2: 17617 keys, 1644715 bytes
+2026/05/27-12:02:18.356 4f7c Compacted 1@2 + 10@3 files => 21371929 bytes
+2026/05/27-12:02:18.357 4f7c compacted to: files[ 0 0 1 14 0 0 0 ]
+2026/05/27-12:02:18.358 4f7c Delete type=2 #6708
+2026/05/27-12:02:23.268 980 Compacting 1@2 + 4@3 files
+2026/05/27-12:02:23.315 980 Generated table #6721@2: 4376 keys, 2124837 bytes
+2026/05/27-12:02:23.426 980 Generated table #6722@2: 98272 keys, 2249200 bytes
+2026/05/27-12:02:23.524 980 Generated table #6723@2: 96279 keys, 2246230 bytes
+2026/05/27-12:02:23.599 980 Generated table #6724@2: 64802 keys, 1918070 bytes
+2026/05/27-12:02:23.599 980 Compacted 1@2 + 4@3 files => 8538337 bytes
+2026/05/27-12:02:23.600 980 compacted to: files[ 0 0 0 14 0 0 0 ]
+2026/05/27-12:02:23.601 980 Delete type=2 #6692
+2026/05/27-12:02:23.601 980 Delete type=2 #6693
+2026/05/27-12:02:23.602 980 Delete type=2 #6694
+2026/05/27-12:02:23.602 980 Delete type=2 #6695
+2026/05/27-12:02:23.602 980 Delete type=2 #6696
+2026/05/27-12:02:23.602 980 Delete type=2 #6697
+2026/05/27-12:02:23.602 980 Delete type=2 #6698
+2026/05/27-12:02:23.602 980 Delete type=2 #6699
+2026/05/27-12:02:23.602 980 Delete type=2 #6700
+2026/05/27-12:02:23.603 980 Delete type=2 #6701
+2026/05/27-12:02:23.603 980 Delete type=2 #6709
